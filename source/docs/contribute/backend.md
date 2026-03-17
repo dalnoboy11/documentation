@@ -3,12 +3,6 @@ title: Backend
 description: "Backend development"
 ---
 
-This page should contain:
-
-- How to get started.
-- What branch to target.
-- How to test locally.
-
 ## Finding the backend repository
 
 The backend repository is hosted @ https://github.com/hacs/integration
@@ -35,3 +29,27 @@ When contributing to the backend, target your PR against the `main` branch.
     - To use and see HACS inside the local Home Assistant instance, you need to [configure it in the Home Assistant UI](/docs/use/configuration/basic.md)
 
 4. When you are happy with the result, push the changes to your fork and create a PR to have it merged to the HACS base.
+
+## Testing locally
+
+Before submitting your PR, make sure to run the tests locally inside the devcontainer:
+
+1. To run the full test suite, use:
+
+    ```bash
+    scripts/test
+    ```
+
+2. To run a specific test file, use:
+
+    ```bash
+    python -m pytest tests/path/to/test_file.py -xvs
+    ```
+
+3. To run linting and formatting checks, use:
+
+    ```bash
+    scripts/lint
+    ```
+
+Make sure all tests pass and there are no linting errors before pushing your changes.
